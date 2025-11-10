@@ -1,0 +1,10 @@
+requests
+PyYAML
+pandas
+beautifulsoup4
+lxml
+selenium
+python-dotenv
+schedule
+feedparser
+plotly
